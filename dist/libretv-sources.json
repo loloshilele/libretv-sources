@@ -191,6 +191,12 @@
       "detail": "https://api.apibdzy.com"
     },
     {
+      "name": "黄色仓库资源",
+      "url": "https://hsckzy888.com/api.php/provide/vod",
+      "isAdult": false,
+      "detail": "https://hsckzy888.com"
+    },
+    {
       "name": "老色X资源站",
       "url": "https://apilsbzy1.com/api.php/provide/vod",
       "isAdult": false,
@@ -231,12 +237,6 @@
       "url": "https://lovedan.net/api.php/provide/vod",
       "isAdult": false,
       "detail": "https://lovedan.net"
-    },
-    {
-      "name": "越南资源站",
-      "url": "https://api.vnzyz.com/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://api.vnzyz.com"
     },
     {
       "name": "小鸡资源站",
