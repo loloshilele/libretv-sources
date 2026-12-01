@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 自动测活源",
   "version": 2,
-  "snapshotDate": "2026-11-30",
+  "snapshotDate": "2026-12-01",
   "generatedBy": "libretv_sources_build.py",
   "sources": [
     {
@@ -185,12 +185,6 @@
       "detail": "https://slapibf.com"
     },
     {
-      "name": "百度云资源站",
-      "url": "https://api.apibdzy.com/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://api.apibdzy.com"
-    },
-    {
       "name": "黄色仓库资源",
       "url": "https://hsckzy888.com/api.php/provide/vod",
       "isAdult": false,
@@ -233,10 +227,10 @@
       "detail": "https://thzy1.me"
     },
     {
-      "name": "艾旦资源站",
-      "url": "https://lovedan.net/api.php/provide/vod",
+      "name": "越南资源站",
+      "url": "https://api.vnzyz.com/api.php/provide/vod",
       "isAdult": false,
-      "detail": "https://lovedan.net"
+      "detail": "https://api.vnzyz.com"
     },
     {
       "name": "小鸡资源站",
