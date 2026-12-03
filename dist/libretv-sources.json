@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 自动测活源",
   "version": 2,
-  "snapshotDate": "2026-12-02",
+  "snapshotDate": "2026-12-03",
   "generatedBy": "libretv_sources_build.py",
   "sources": [
     {
