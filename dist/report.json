@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:03:55+00:00",
+  "generatedAt": "2026-12-06T23:50:11+00:00",
   "source": "https://mylazily.github.io/ziyuanzhan/data/online.json",
   "alive": 46,
   "dropped": 4,
@@ -9,7 +9,7 @@
       "url": "https://jipinvip1.com/api.php/provide/vod",
       "detail": "https://jipinvip1.com",
       "rating": 4.8,
-      "resources": 76117,
+      "resources": 76207,
       "todayUpdates": 20,
       "tags": [
         "无广告",
@@ -17,23 +17,23 @@
         "秒播",
         "极品"
       ],
-      "apiMs": 555,
+      "apiMs": 476,
       "playOk": true,
-      "playMs": 9755
+      "playMs": 10460
     },
     {
       "name": "暴风资源站",
       "url": "https://bfzyapi.com/api.php/provide/vod",
       "detail": "https://bfzyapi.com",
       "rating": 4.6,
-      "resources": 174439,
+      "resources": 174441,
       "todayUpdates": 4,
       "tags": [
         "秒播",
         "无水印",
         "稳定"
       ],
-      "apiMs": 536,
+      "apiMs": 557,
       "playOk": false,
       "playMs": null
     },
@@ -42,14 +42,14 @@
       "url": "https://api.wujinapi.me/api.php/provide/vod",
       "detail": "https://api.wujinapi.me",
       "rating": 4.5,
-      "resources": 126745,
+      "resources": 126776,
       "todayUpdates": 20,
       "tags": [
         "资源丰富",
         "稳定",
         "采集站"
       ],
-      "apiMs": 53,
+      "apiMs": 181,
       "playOk": false,
       "playMs": null
     },
@@ -58,14 +58,14 @@
       "url": "http://zuidazy.me/api.php/provide/vod",
       "detail": "http://zuidazy.me",
       "rating": 4.5,
-      "resources": 126750,
+      "resources": 126802,
       "todayUpdates": 5,
       "tags": [
         "资源量大",
         "老牌",
         "稳定"
       ],
-      "apiMs": 179,
+      "apiMs": 328,
       "playOk": false,
       "playMs": null
     },
@@ -74,14 +74,14 @@
       "url": "https://api.niuniuzy.me/api.php/provide/vod",
       "detail": "https://api.niuniuzy.me",
       "rating": 4.5,
-      "resources": 126747,
+      "resources": 126798,
       "todayUpdates": 5,
       "tags": [
         "稳定",
         "高速",
         "采集站"
       ],
-      "apiMs": 192,
+      "apiMs": 266,
       "playOk": false,
       "playMs": null
     },
@@ -97,9 +97,9 @@
         "采集站",
         "影视资源"
       ],
-      "apiMs": 933,
+      "apiMs": 819,
       "playOk": true,
-      "playMs": 403
+      "playMs": 477
     },
     {
       "name": "奶香香资源站",
@@ -113,23 +113,23 @@
         "综合",
         "API"
       ],
-      "apiMs": 8502,
+      "apiMs": 429,
       "playOk": true,
-      "playMs": 352
+      "playMs": 333
     },
     {
       "name": "豪华资源站",
       "url": "https://haohuazy.com/api.php/provide/vod",
       "detail": "https://haohuazy.com",
       "rating": 4.5,
-      "resources": 119302,
+      "resources": 119303,
       "todayUpdates": 17,
       "tags": [
         "无广告",
         "无水印",
         "采集站"
       ],
-      "apiMs": 297,
+      "apiMs": 348,
       "playOk": false,
       "playMs": null
     },
@@ -138,46 +138,46 @@
       "url": "https://360zy.com/api.php/provide/vod",
       "detail": "https://360zy.com",
       "rating": 4.5,
-      "resources": 76564,
+      "resources": 76565,
       "todayUpdates": 20,
       "tags": [
         "影视资源",
         "采集站",
         "API"
       ],
-      "apiMs": 1409,
+      "apiMs": 1473,
       "playOk": true,
-      "playMs": 921
+      "playMs": 868
     },
     {
       "name": "红牛资源站",
       "url": "http://hongniuzy2.com/api.php/provide/vod",
       "detail": "http://hongniuzy2.com",
       "rating": 4.5,
-      "resources": 119619,
+      "resources": 119620,
       "todayUpdates": 17,
       "tags": [
         "老牌",
         "稳定",
         "m3u8"
       ],
-      "apiMs": 196,
+      "apiMs": 293,
       "playOk": true,
-      "playMs": 3504
+      "playMs": 1565
     },
     {
       "name": "鸭鸭资源站",
       "url": "https://cj.yayazy.net/api.php/provide/vod",
       "detail": "https://cj.yayazy.net",
       "rating": 4.4,
-      "resources": 124814,
+      "resources": 124866,
       "todayUpdates": 5,
       "tags": [
         "稳定",
         "资源丰富",
         "采集站"
       ],
-      "apiMs": 225,
+      "apiMs": 239,
       "playOk": false,
       "playMs": null
     },
@@ -186,14 +186,14 @@
       "url": "https://jszyapi.com/api.php/provide/vod",
       "detail": "https://jszyapi.com",
       "rating": 4.4,
-      "resources": 118543,
+      "resources": 118544,
       "todayUpdates": 16,
       "tags": [
         "极速",
         "JSON",
         "采集站"
       ],
-      "apiMs": 108,
+      "apiMs": 128,
       "playOk": false,
       "playMs": null
     },
@@ -202,14 +202,14 @@
       "url": "https://tyyszyapi.com/api.php/provide/vod",
       "detail": "https://tyyszyapi.com",
       "rating": 4.4,
-      "resources": 78073,
+      "resources": 78103,
       "todayUpdates": 13,
       "tags": [
         "稳定",
         "影视资源",
         "采集站"
       ],
-      "apiMs": 268,
+      "apiMs": 280,
       "playOk": false,
       "playMs": null
     },
@@ -218,30 +218,30 @@
       "url": "https://apidanaizi.com/api.php/provide/vod",
       "detail": "https://apidanaizi.com",
       "rating": 4.4,
-      "resources": 147489,
+      "resources": 147661,
       "todayUpdates": 20,
       "tags": [
         "影视资源",
         "API",
         "采集站"
       ],
-      "apiMs": 453,
+      "apiMs": 431,
       "playOk": true,
-      "playMs": 267
+      "playMs": 251
     },
     {
       "name": "索尼采集站",
       "url": "https://suonizy.net/api.php/provide/vod",
       "detail": "https://suonizy.net",
       "rating": 4.4,
-      "resources": 150607,
+      "resources": 150636,
       "todayUpdates": 20,
       "tags": [
         "资源丰富",
         "稳定",
         "采集站"
       ],
-      "apiMs": 239,
+      "apiMs": 294,
       "playOk": false,
       "playMs": null
     },
@@ -257,7 +257,7 @@
         "API",
         "精品"
       ],
-      "apiMs": 321,
+      "apiMs": 422,
       "playOk": null,
       "playMs": null
     },
@@ -273,7 +273,7 @@
         "精品",
         "新站"
       ],
-      "apiMs": 163,
+      "apiMs": 183,
       "playOk": null,
       "playMs": null
     },
@@ -289,7 +289,7 @@
         "稳定",
         "采集站"
       ],
-      "apiMs": 269,
+      "apiMs": 809,
       "playOk": null,
       "playMs": null
     },
@@ -298,14 +298,14 @@
       "url": "https://huyazy.net/api.php/provide/vod",
       "detail": "https://huyazy.net",
       "rating": 4.4,
-      "resources": 119136,
+      "resources": 119137,
       "todayUpdates": 17,
       "tags": [
         "资源丰富",
         "稳定",
         "采集站"
       ],
-      "apiMs": 619,
+      "apiMs": 224,
       "playOk": null,
       "playMs": null
     },
@@ -314,14 +314,14 @@
       "url": "https://www.jingpinx.com/api.php/provide/vod",
       "detail": "https://www.jingpinx.com",
       "rating": 4.4,
-      "resources": 70586,
+      "resources": 70705,
       "todayUpdates": 20,
       "tags": [
         "采集站",
         "热门",
         "极速"
       ],
-      "apiMs": 766,
+      "apiMs": 868,
       "playOk": null,
       "playMs": null
     },
@@ -330,14 +330,14 @@
       "url": "https://jyzyapi.com/provide/vod",
       "detail": "https://jyzyapi.com",
       "rating": 4.4,
-      "resources": 120197,
+      "resources": 120198,
       "todayUpdates": 17,
       "tags": [
         "m3u8",
         "直链",
         "稳定"
       ],
-      "apiMs": 158,
+      "apiMs": 124,
       "playOk": null,
       "playMs": null
     },
@@ -353,7 +353,7 @@
         "可靠",
         "采集站"
       ],
-      "apiMs": 902,
+      "apiMs": 1154,
       "playOk": null,
       "playMs": null
     },
@@ -362,14 +362,14 @@
       "url": "https://heiliaozyapi.com/api.php/provide/vod",
       "detail": "https://heiliaozyapi.com",
       "rating": 4.4,
-      "resources": 105606,
+      "resources": 105667,
       "todayUpdates": 50,
       "tags": [
         "采集站",
         "API",
         "高清"
       ],
-      "apiMs": 1023,
+      "apiMs": 745,
       "playOk": null,
       "playMs": null
     },
@@ -385,7 +385,7 @@
         "稳定",
         "采集站"
       ],
-      "apiMs": 1571,
+      "apiMs": 1368,
       "playOk": null,
       "playMs": null
     },
@@ -394,14 +394,14 @@
       "url": "https://subocj.com/api.php/provide/vod",
       "detail": "https://subocj.com",
       "rating": 4.4,
-      "resources": 120134,
+      "resources": 120135,
       "todayUpdates": 17,
       "tags": [
         "JSON",
         "稳定",
         "采集站"
       ],
-      "apiMs": 1032,
+      "apiMs": 970,
       "playOk": null,
       "playMs": null
     },
@@ -417,7 +417,7 @@
         "综合",
         "新站"
       ],
-      "apiMs": 1037,
+      "apiMs": 968,
       "playOk": null,
       "playMs": null
     },
@@ -426,14 +426,14 @@
       "url": "https://api.guangsuapi.com/api.php/provide/vod",
       "detail": "https://api.guangsuapi.com",
       "rating": 4.3,
-      "resources": 120212,
+      "resources": 120213,
       "todayUpdates": 17,
       "tags": [
         "极速",
         "m3u8",
         "直链"
       ],
-      "apiMs": 156,
+      "apiMs": 200,
       "playOk": null,
       "playMs": null
     },
@@ -449,7 +449,7 @@
         "API",
         "极速"
       ],
-      "apiMs": 401,
+      "apiMs": 135,
       "playOk": null,
       "playMs": null
     },
@@ -458,14 +458,14 @@
       "url": "https://mtzy5.com/api.php/provide/vod",
       "detail": "https://mtzy5.com",
       "rating": 4.3,
-      "resources": 154352,
+      "resources": 154359,
       "todayUpdates": 20,
       "tags": [
         "稳定",
         "更新及时",
         "采集站"
       ],
-      "apiMs": 1051,
+      "apiMs": 1108,
       "playOk": null,
       "playMs": null
     },
@@ -481,7 +481,7 @@
         "影视资源",
         "热门"
       ],
-      "apiMs": 313,
+      "apiMs": 379,
       "playOk": null,
       "playMs": null
     },
@@ -490,14 +490,14 @@
       "url": "https://api.apibdzy.com/api.php/provide/vod",
       "detail": "https://api.apibdzy.com",
       "rating": 4.3,
-      "resources": 49968,
+      "resources": 49983,
       "todayUpdates": 3,
       "tags": [
         "资源丰富",
         "稳定",
         "采集站"
       ],
-      "apiMs": 208,
+      "apiMs": 276,
       "playOk": null,
       "playMs": null
     },
@@ -513,7 +513,7 @@
         "精品",
         "稳定"
       ],
-      "apiMs": 90,
+      "apiMs": 145,
       "playOk": null,
       "playMs": null
     },
@@ -529,7 +529,7 @@
         "极速",
         "综合"
       ],
-      "apiMs": 171,
+      "apiMs": 236,
       "playOk": null,
       "playMs": null
     },
@@ -545,7 +545,7 @@
         "API",
         "高清"
       ],
-      "apiMs": 165,
+      "apiMs": 163,
       "playOk": null,
       "playMs": null
     },
@@ -561,7 +561,7 @@
         "精品",
         "采集站"
       ],
-      "apiMs": 360,
+      "apiMs": 255,
       "playOk": null,
       "playMs": null
     },
@@ -570,14 +570,14 @@
       "url": "https://lbapi9.com/api.php/provide/vod",
       "detail": "https://lbapi9.com",
       "rating": 4.2,
-      "resources": 342103,
+      "resources": 342105,
       "todayUpdates": 20,
       "tags": [
         "综合",
         "API",
         "稳定"
       ],
-      "apiMs": 1043,
+      "apiMs": 371,
       "playOk": null,
       "playMs": null
     },
@@ -586,14 +586,14 @@
       "url": "https://91md.me/api.php/provide/vod",
       "detail": "https://91md.me",
       "rating": 4.2,
-      "resources": 42015,
+      "resources": 42065,
       "todayUpdates": 25,
       "tags": [
         "精品",
         "稳定",
         "影视资源"
       ],
-      "apiMs": 372,
+      "apiMs": 250,
       "playOk": null,
       "playMs": null
     },
@@ -602,14 +602,14 @@
       "url": "https://thzy1.me/api.php/provide/vod",
       "detail": "https://thzy1.me",
       "rating": 4.2,
-      "resources": 155915,
+      "resources": 156030,
       "todayUpdates": 20,
       "tags": [
         "影视资源",
         "综合",
         "精品"
       ],
-      "apiMs": 911,
+      "apiMs": 930,
       "playOk": null,
       "playMs": null
     },
@@ -618,13 +618,13 @@
       "url": "https://lovedan.net/api.php/provide/vod",
       "detail": "https://lovedan.net",
       "rating": 4.2,
-      "resources": 192077,
+      "resources": 192098,
       "todayUpdates": 0,
       "tags": [
         "影视资源",
         "采集站"
       ],
-      "apiMs": 1019,
+      "apiMs": 1005,
       "playOk": null,
       "playMs": null
     },
@@ -640,7 +640,7 @@
         "精品",
         "新站"
       ],
-      "apiMs": 235,
+      "apiMs": 201,
       "playOk": null,
       "playMs": null
     },
@@ -656,7 +656,7 @@
         "综合",
         "极速"
       ],
-      "apiMs": 392,
+      "apiMs": 317,
       "playOk": null,
       "playMs": null
     },
@@ -672,7 +672,7 @@
         "精品",
         "极速"
       ],
-      "apiMs": 593,
+      "apiMs": 589,
       "playOk": null,
       "playMs": null
     },
@@ -688,7 +688,7 @@
         "API",
         "采集站"
       ],
-      "apiMs": 218,
+      "apiMs": 220,
       "playOk": null,
       "playMs": null
     },
@@ -697,14 +697,14 @@
       "url": "https://json.xingba222.com/api.php/provide/vod",
       "detail": "https://json.xingba222.com",
       "rating": 4.0,
-      "resources": 130283,
+      "resources": 130465,
       "todayUpdates": 0,
       "tags": [
         "新站",
         "稳定",
         "热门"
       ],
-      "apiMs": 421,
+      "apiMs": 458,
       "playOk": null,
       "playMs": null
     },
@@ -713,14 +713,14 @@
       "url": "https://ikunzyapi.com/api.php/provide/vod",
       "detail": "https://ikunzyapi.com",
       "rating": 4.0,
-      "resources": 67962,
+      "resources": 67963,
       "todayUpdates": 20,
       "tags": [
         "影视资源",
         "采集站",
         "API"
       ],
-      "apiMs": 284,
+      "apiMs": 189,
       "playOk": null,
       "playMs": null
     },
@@ -729,14 +729,14 @@
       "url": "https://fqzy.me/api.php/provide/vod",
       "detail": "https://fqzy.me",
       "rating": 4.0,
-      "resources": 125669,
+      "resources": 125853,
       "todayUpdates": 20,
       "tags": [
         "影视资源",
         "精品",
         "极速"
       ],
-      "apiMs": 866,
+      "apiMs": 977,
       "playOk": null,
       "playMs": null
     }
