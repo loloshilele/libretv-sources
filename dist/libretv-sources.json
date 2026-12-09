@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 自动测活源",
   "version": 2,
-  "snapshotDate": "2026-12-08",
+  "snapshotDate": "2026-12-09",
   "generatedBy": "libretv_sources_build.py",
   "sources": [
     {
@@ -143,12 +143,6 @@
       "detail": "https://heiliaozyapi.com"
     },
     {
-      "name": "爱奇艺资源站",
-      "url": "https://iqiyizyapi.com/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://iqiyizyapi.com"
-    },
-    {
       "name": "速播资源站",
       "url": "https://subocj.com/api.php/provide/vod",
       "isAdult": false,
@@ -231,12 +225,6 @@
       "url": "https://thzy1.me/api.php/provide/vod",
       "isAdult": false,
       "detail": "https://thzy1.me"
-    },
-    {
-      "name": "艾旦资源站",
-      "url": "https://lovedan.net/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://lovedan.net"
     },
     {
       "name": "越南资源站",
