@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 自动测活源",
   "version": 2,
-  "snapshotDate": "2026-12-17",
+  "snapshotDate": "2026-12-18",
   "generatedBy": "libretv_sources_build.py",
   "sources": [
     {
@@ -93,12 +93,6 @@
       "url": "https://suonizy.net/api.php/provide/vod",
       "isAdult": false,
       "detail": "https://suonizy.net"
-    },
-    {
-      "name": "樱花资源站",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://m3u8.apiyhzy.com"
     },
     {
       "name": "JKUN资源站",
