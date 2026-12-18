@@ -95,6 +95,12 @@
       "detail": "https://suonizy.net"
     },
     {
+      "name": "樱花资源站",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "isAdult": false,
+      "detail": "https://m3u8.apiyhzy.com"
+    },
+    {
       "name": "JKUN资源站",
       "url": "https://jkunzyapi.com/api.php/provide/vod",
       "isAdult": false,
