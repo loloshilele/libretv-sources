@@ -23,6 +23,12 @@
       "detail": "https://api.wujinapi.me"
     },
     {
+      "name": "最大资源站",
+      "url": "http://zuidazy.me/api.php/provide/vod",
+      "isAdult": false,
+      "detail": "http://zuidazy.me"
+    },
+    {
       "name": "牛牛资源",
       "url": "https://api.niuniuzy.me/api.php/provide/vod",
       "isAdult": false,
