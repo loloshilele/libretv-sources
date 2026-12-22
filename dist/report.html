@@ -30,13 +30,13 @@
  footer{margin-top:26px;font-size:11.5px;color:var(--tx3);line-height:1.8}
 </style></head><body><div class="wrap">
 <h1>LibreTV 源 · 测活报告</h1>
-<div class="sub">生成于 2026-12-22 05:55 · 数据源 <span class="mono">https://mylazily.github.io/ziyuanzhan/data/online.json</span><br>
+<div class="sub">生成于 2026-12-22 13:20 · 数据源 <span class="mono">https://mylazily.github.io/ziyuanzhan/data/online.json</span><br>
 只保留采集接口真正返回数据的源；深度探测项额外验证了 m3u8 索引与首个分片是否可达。</div>
 <div class="kpis">
   <div class="kpi g"><b>45</b><span>存活点播源</span></div>
   <div class="kpi r"><b>5</b><span>探测失败已剔除</span></div>
   <div class="kpi y"><b>15</b><span>深度探测</span></div>
-  <div class="kpi"><b>549ms</b><span>平均接口延迟</span></div>
+  <div class="kpi"><b>464ms</b><span>平均接口延迟</span></div>
 </div>
 <table><thead><tr>
 <th>#</th><th>名称 / 标签</th><th>采集接口</th><th>评分</th><th>资源数</th><th>延迟</th><th>今日更新</th><th>播放验证</th>
@@ -47,25 +47,25 @@
       <td class="mono sm">https://jipinvip1.com/api.php/provide/vod</td>
       <td class="num">4.8</td>
       <td class="num">77654</td>
-      <td class="num">446ms</td>
+      <td class="num">378ms</td>
       <td class="num">20</td>
-      <td><span class="ok">可播 5155ms</span></td>
+      <td><span class="ok">可播 181ms</span></td>
     </tr><tr>
       <td class="idx">2</td>
       <td><div class="nm">暴风资源站 </div><div class="tags"><span class="tag">秒播</span> <span class="tag">无水印</span> <span class="tag">稳定</span></div></td>
       <td class="mono sm">https://bfzyapi.com/api.php/provide/vod</td>
       <td class="num">4.6</td>
-      <td class="num">176663</td>
-      <td class="num">570ms</td>
+      <td class="num">176669</td>
+      <td class="num">278ms</td>
       <td class="num">4</td>
-      <td><span class="ok">可播 755ms</span></td>
+      <td><span class="bad">m3u8 HTTP 404</span></td>
     </tr><tr>
       <td class="idx">3</td>
       <td><div class="nm">无尽资源站 </div><div class="tags"><span class="tag">资源丰富</span> <span class="tag">稳定</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://api.wujinapi.me/api.php/provide/vod</td>
       <td class="num">4.5</td>
-      <td class="num">127934</td>
-      <td class="num">47ms</td>
+      <td class="num">127969</td>
+      <td class="num">41ms</td>
       <td class="num">20</td>
       <td><span class="bad">m3u8 HTTP 403</span></td>
     </tr><tr>
@@ -73,8 +73,8 @@
       <td><div class="nm">最大资源站 </div><div class="tags"><span class="tag">资源量大</span> <span class="tag">老牌</span> <span class="tag">稳定</span></div></td>
       <td class="mono sm">http://zuidazy.me/api.php/provide/vod</td>
       <td class="num">4.5</td>
-      <td class="num">127425</td>
-      <td class="num">249ms</td>
+      <td class="num">127436</td>
+      <td class="num">121ms</td>
       <td class="num">5</td>
       <td><span class="bad">m3u8 HTTP 403</span></td>
     </tr><tr>
@@ -82,8 +82,8 @@
       <td><div class="nm">牛牛资源 </div><div class="tags"><span class="tag">稳定</span> <span class="tag">高速</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://api.niuniuzy.me/api.php/provide/vod</td>
       <td class="num">4.5</td>
-      <td class="num">127429</td>
-      <td class="num">253ms</td>
+      <td class="num">127440</td>
+      <td class="num">122ms</td>
       <td class="num">5</td>
       <td><span class="bad">m3u8 HTTP 403</span></td>
     </tr><tr>
@@ -91,26 +91,26 @@
       <td><div class="nm">辣椒资源站 </div><div class="tags"><span class="tag">高清</span> <span class="tag">采集站</span> <span class="tag">影视资源</span></div></td>
       <td class="mono sm">https://apilj.com/api.php/provide/vod</td>
       <td class="num">4.5</td>
-      <td class="num">236049</td>
-      <td class="num">849ms</td>
+      <td class="num">236126</td>
+      <td class="num">760ms</td>
       <td class="num">20</td>
-      <td><span class="ok">可播 391ms</span></td>
+      <td><span class="ok">可播 567ms</span></td>
     </tr><tr>
       <td class="idx">7</td>
       <td><div class="nm">奶香香资源站 </div><div class="tags"><span class="tag">极速</span> <span class="tag">综合</span> <span class="tag">API</span></div></td>
       <td class="mono sm">https://naixxzy.com/api.php/provide/vod</td>
       <td class="num">4.5</td>
       <td class="num">187171</td>
-      <td class="num">1011ms</td>
+      <td class="num">1000ms</td>
       <td class="num">50</td>
-      <td><span class="ok">可播 376ms</span></td>
+      <td><span class="ok">可播 280ms</span></td>
     </tr><tr>
       <td class="idx">8</td>
       <td><div class="nm">豪华资源站 </div><div class="tags"><span class="tag">无广告</span> <span class="tag">无水印</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://haohuazy.com/api.php/provide/vod</td>
       <td class="num">4.5</td>
-      <td class="num">120660</td>
-      <td class="num">729ms</td>
+      <td class="num">120731</td>
+      <td class="num">603ms</td>
       <td class="num">17</td>
       <td><span class="bad">m3u8 RemoteDisconnected: Remote end closed connection without response</span></td>
     </tr><tr>
@@ -118,35 +118,35 @@
       <td><div class="nm">360资源站 </div><div class="tags"><span class="tag">影视资源</span> <span class="tag">采集站</span> <span class="tag">API</span></div></td>
       <td class="mono sm">https://360zy.com/api.php/provide/vod</td>
       <td class="num">4.5</td>
-      <td class="num">77643</td>
-      <td class="num">1236ms</td>
+      <td class="num">77648</td>
+      <td class="num">801ms</td>
       <td class="num">20</td>
-      <td><span class="ok">可播 1876ms</span></td>
+      <td><span class="ok">可播 1729ms</span></td>
     </tr><tr>
       <td class="idx">10</td>
       <td><div class="nm">红牛资源站 </div><div class="tags"><span class="tag">老牌</span> <span class="tag">稳定</span> <span class="tag">m3u8</span></div></td>
       <td class="mono sm">http://hongniuzy2.com/api.php/provide/vod</td>
       <td class="num">4.5</td>
-      <td class="num">120978</td>
-      <td class="num">265ms</td>
+      <td class="num">121049</td>
+      <td class="num">168ms</td>
       <td class="num">17</td>
-      <td><span class="ok">可播 2042ms</span></td>
+      <td><span class="ok">可播 2517ms</span></td>
     </tr><tr>
       <td class="idx">11</td>
       <td><div class="nm">鸭鸭资源站 </div><div class="tags"><span class="tag">稳定</span> <span class="tag">资源丰富</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://cj.yayazy.net/api.php/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">125501</td>
-      <td class="num">222ms</td>
+      <td class="num">125512</td>
+      <td class="num">148ms</td>
       <td class="num">5</td>
-      <td><span class="bad">m3u8 URLError: &lt;urlopen error timed out&gt;</span></td>
+      <td><span class="bad">m3u8 HTTP 403</span></td>
     </tr><tr>
       <td class="idx">12</td>
       <td><div class="nm">极速资源站 </div><div class="tags"><span class="tag">极速</span> <span class="tag">JSON</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://jszyapi.com/api.php/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">119902</td>
-      <td class="num">89ms</td>
+      <td class="num">119973</td>
+      <td class="num">121ms</td>
       <td class="num">16</td>
       <td><span class="bad">m3u8 RemoteDisconnected: Remote end closed connection without response</span></td>
     </tr><tr>
@@ -154,8 +154,8 @@
       <td><div class="nm">天涯影视资源站 </div><div class="tags"><span class="tag">稳定</span> <span class="tag">影视资源</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://tyyszyapi.com/api.php/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">78569</td>
-      <td class="num">283ms</td>
+      <td class="num">78575</td>
+      <td class="num">166ms</td>
       <td class="num">13</td>
       <td><span class="bad">m3u8 RemoteDisconnected: Remote end closed connection without response</span></td>
     </tr><tr>
@@ -164,16 +164,16 @@
       <td class="mono sm">https://apidanaizi.com/api.php/provide/vod</td>
       <td class="num">4.4</td>
       <td class="num">150091</td>
-      <td class="num">477ms</td>
+      <td class="num">414ms</td>
       <td class="num">20</td>
-      <td><span class="ok">可播 276ms</span></td>
+      <td><span class="ok">可播 106ms</span></td>
     </tr><tr>
       <td class="idx">15</td>
       <td><div class="nm">索尼采集站 </div><div class="tags"><span class="tag">资源丰富</span> <span class="tag">稳定</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://suonizy.net/api.php/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">151707</td>
-      <td class="num">252ms</td>
+      <td class="num">151749</td>
+      <td class="num">193ms</td>
       <td class="num">20</td>
       <td><span class="bad">m3u8 HTTP 403</span></td>
     </tr><tr>
@@ -182,7 +182,7 @@
       <td class="mono sm">https://m3u8.apiyhzy.com/api.php/provide/vod</td>
       <td class="num">4.4</td>
       <td class="num">106914</td>
-      <td class="num">332ms</td>
+      <td class="num">297ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -191,7 +191,7 @@
       <td class="mono sm">https://jkunzyapi.com/api.php/provide/vod</td>
       <td class="num">4.4</td>
       <td class="num">137415</td>
-      <td class="num">141ms</td>
+      <td class="num">340ms</td>
       <td class="num">50</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -199,8 +199,8 @@
       <td><div class="nm">非凡资源站 </div><div class="tags"><span class="tag">JSON</span> <span class="tag">稳定</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://ffzy5.tv/api.php/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">99769</td>
-      <td class="num">807ms</td>
+      <td class="num">99774</td>
+      <td class="num">76ms</td>
       <td class="num">12</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -208,8 +208,8 @@
       <td><div class="nm">虎牙资源站 </div><div class="tags"><span class="tag">资源丰富</span> <span class="tag">稳定</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://huyazy.net/api.php/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">120485</td>
-      <td class="num">587ms</td>
+      <td class="num">120565</td>
+      <td class="num">210ms</td>
       <td class="num">17</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -217,8 +217,8 @@
       <td><div class="nm">精品X资源站 </div><div class="tags"><span class="tag">采集站</span> <span class="tag">热门</span> <span class="tag">极速</span></div></td>
       <td class="mono sm">https://www.jingpinx.com/api.php/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">73279</td>
-      <td class="num">764ms</td>
+      <td class="num">73309</td>
+      <td class="num">1084ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -226,8 +226,8 @@
       <td><div class="nm">金鹰资源站 </div><div class="tags"><span class="tag">m3u8</span> <span class="tag">直链</span> <span class="tag">稳定</span></div></td>
       <td class="mono sm">https://jyzyapi.com/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">121546</td>
-      <td class="num">79ms</td>
+      <td class="num">121626</td>
+      <td class="num">74ms</td>
       <td class="num">17</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -235,8 +235,8 @@
       <td><div class="nm">黑料资源站 </div><div class="tags"><span class="tag">采集站</span> <span class="tag">API</span> <span class="tag">高清</span></div></td>
       <td class="mono sm">https://heiliaozyapi.com/api.php/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">106578</td>
-      <td class="num">1035ms</td>
+      <td class="num">106624</td>
+      <td class="num">808ms</td>
       <td class="num">50</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -244,8 +244,8 @@
       <td><div class="nm">爱奇艺资源站 </div><div class="tags"><span class="tag">资源丰富</span> <span class="tag">稳定</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://iqiyizyapi.com/api.php/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">72694</td>
-      <td class="num">1149ms</td>
+      <td class="num">72737</td>
+      <td class="num">1030ms</td>
       <td class="num">15</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -253,8 +253,8 @@
       <td><div class="nm">速播资源站 </div><div class="tags"><span class="tag">JSON</span> <span class="tag">稳定</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://subocj.com/api.php/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">121492</td>
-      <td class="num">877ms</td>
+      <td class="num">121563</td>
+      <td class="num">792ms</td>
       <td class="num">17</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -262,8 +262,8 @@
       <td><div class="nm">鲨鱼资源站 </div><div class="tags"><span class="tag">影视资源</span> <span class="tag">综合</span> <span class="tag">新站</span></div></td>
       <td class="mono sm">https://shayuapi.com/api.php/provide/vod</td>
       <td class="num">4.4</td>
-      <td class="num">295821</td>
-      <td class="num">995ms</td>
+      <td class="num">295965</td>
+      <td class="num">858ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -271,8 +271,8 @@
       <td><div class="nm">光速资源站 </div><div class="tags"><span class="tag">极速</span> <span class="tag">m3u8</span> <span class="tag">直链</span></div></td>
       <td class="mono sm">https://api.guangsuapi.com/api.php/provide/vod</td>
       <td class="num">4.3</td>
-      <td class="num">121573</td>
-      <td class="num">138ms</td>
+      <td class="num">121644</td>
+      <td class="num">65ms</td>
       <td class="num">17</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -281,7 +281,7 @@
       <td class="mono sm">https://155api.com/api.php/provide/vod</td>
       <td class="num">4.3</td>
       <td class="num">196484</td>
-      <td class="num">334ms</td>
+      <td class="num">79ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -289,8 +289,8 @@
       <td><div class="nm">茅台资源站 </div><div class="tags"><span class="tag">稳定</span> <span class="tag">更新及时</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://mtzy5.com/api.php/provide/vod</td>
       <td class="num">4.3</td>
-      <td class="num">155503</td>
-      <td class="num">3552ms</td>
+      <td class="num">155532</td>
+      <td class="num">1228ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -299,7 +299,7 @@
       <td class="mono sm">https://slapibf.com/api.php/provide/vod</td>
       <td class="num">4.3</td>
       <td class="num">269545</td>
-      <td class="num">340ms</td>
+      <td class="num">269ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -307,8 +307,8 @@
       <td><div class="nm">百度云资源站 </div><div class="tags"><span class="tag">资源丰富</span> <span class="tag">稳定</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://api.apibdzy.com/api.php/provide/vod</td>
       <td class="num">4.3</td>
-      <td class="num">50201</td>
-      <td class="num">281ms</td>
+      <td class="num">50206</td>
+      <td class="num">167ms</td>
       <td class="num">3</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -316,8 +316,8 @@
       <td><div class="nm">黄色仓库资源 </div><div class="tags"><span class="tag">热门</span> <span class="tag">精品</span> <span class="tag">稳定</span></div></td>
       <td class="mono sm">https://hsckzy888.com/api.php/provide/vod</td>
       <td class="num">4.2</td>
-      <td class="num">72988</td>
-      <td class="num">156ms</td>
+      <td class="num">73038</td>
+      <td class="num">282ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -325,8 +325,8 @@
       <td><div class="nm">老色X资源站 </div><div class="tags"><span class="tag">稳定</span> <span class="tag">极速</span> <span class="tag">综合</span></div></td>
       <td class="mono sm">https://apilsbzy1.com/api.php/provide/vod</td>
       <td class="num">4.2</td>
-      <td class="num">232827</td>
-      <td class="num">281ms</td>
+      <td class="num">233002</td>
+      <td class="num">163ms</td>
       <td class="num">10</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -334,8 +334,8 @@
       <td><div class="nm">玉兔资源站 </div><div class="tags"><span class="tag">影视资源</span> <span class="tag">API</span> <span class="tag">高清</span></div></td>
       <td class="mono sm">https://apiyutu.com/api.php/provide/vod</td>
       <td class="num">4.2</td>
-      <td class="num">232827</td>
-      <td class="num">231ms</td>
+      <td class="num">233002</td>
+      <td class="num">130ms</td>
       <td class="num">10</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -344,7 +344,7 @@
       <td class="mono sm">https://aosikazy.com/api.php/provide/vod</td>
       <td class="num">4.2</td>
       <td class="num">223473</td>
-      <td class="num">505ms</td>
+      <td class="num">110ms</td>
       <td class="num">50</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -353,7 +353,7 @@
       <td class="mono sm">https://lbapi9.com/api.php/provide/vod</td>
       <td class="num">4.2</td>
       <td class="num">344355</td>
-      <td class="num">1121ms</td>
+      <td class="num">283ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -362,7 +362,7 @@
       <td class="mono sm">https://91md.me/api.php/provide/vod</td>
       <td class="num">4.2</td>
       <td class="num">42669</td>
-      <td class="num">180ms</td>
+      <td class="num">79ms</td>
       <td class="num">25</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -370,8 +370,8 @@
       <td><div class="nm">桃花资源站 </div><div class="tags"><span class="tag">影视资源</span> <span class="tag">综合</span> <span class="tag">精品</span></div></td>
       <td class="mono sm">https://thzy1.me/api.php/provide/vod</td>
       <td class="num">4.2</td>
-      <td class="num">158637</td>
-      <td class="num">926ms</td>
+      <td class="num">158667</td>
+      <td class="num">1059ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -379,8 +379,8 @@
       <td><div class="nm">艾旦资源站 </div><div class="tags"><span class="tag">影视资源</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://lovedan.net/api.php/provide/vod</td>
       <td class="num">4.2</td>
-      <td class="num">193760</td>
-      <td class="num">917ms</td>
+      <td class="num">193825</td>
+      <td class="num">1145ms</td>
       <td class="num">0</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -389,7 +389,7 @@
       <td class="mono sm">https://api.vnzyz.com/api.php/provide/vod</td>
       <td class="num">4.1</td>
       <td class="num">13101</td>
-      <td class="num">259ms</td>
+      <td class="num">140ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -398,7 +398,7 @@
       <td class="mono sm">https://api.xiaojizy.live/provide/vod</td>
       <td class="num">4.1</td>
       <td class="num">86774</td>
-      <td class="num">547ms</td>
+      <td class="num">229ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -406,8 +406,8 @@
       <td><div class="nm">番号资源站 </div><div class="tags"><span class="tag">综合</span> <span class="tag">精品</span> <span class="tag">极速</span></div></td>
       <td class="mono sm">http://fhapi9.com/api.php/provide/vod</td>
       <td class="num">4.1</td>
-      <td class="num">241559</td>
-      <td class="num">569ms</td>
+      <td class="num">241636</td>
+      <td class="num">530ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -415,8 +415,8 @@
       <td><div class="nm">滴滴资源站 </div><div class="tags"><span class="tag">精品</span> <span class="tag">API</span> <span class="tag">采集站</span></div></td>
       <td class="mono sm">https://api.ddapi.cc/api.php/provide/vod</td>
       <td class="num">4.0</td>
-      <td class="num">48525</td>
-      <td class="num">226ms</td>
+      <td class="num">48543</td>
+      <td class="num">263ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -424,8 +424,8 @@
       <td><div class="nm">杏吧资源站 </div><div class="tags"><span class="tag">新站</span> <span class="tag">稳定</span> <span class="tag">热门</span></div></td>
       <td class="mono sm">https://json.xingba222.com/api.php/provide/vod</td>
       <td class="num">4.0</td>
-      <td class="num">133273</td>
-      <td class="num">689ms</td>
+      <td class="num">133445</td>
+      <td class="num">322ms</td>
       <td class="num">0</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -433,8 +433,8 @@
       <td><div class="nm">爱坤资源站 </div><div class="tags"><span class="tag">影视资源</span> <span class="tag">采集站</span> <span class="tag">API</span></div></td>
       <td class="mono sm">https://ikunzyapi.com/api.php/provide/vod</td>
       <td class="num">4.0</td>
-      <td class="num">68135</td>
-      <td class="num">249ms</td>
+      <td class="num">68141</td>
+      <td class="num">120ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr><tr>
@@ -442,8 +442,8 @@
       <td><div class="nm">番茄资源站 </div><div class="tags"><span class="tag">影视资源</span> <span class="tag">精品</span> <span class="tag">极速</span></div></td>
       <td class="mono sm">https://fqzy.me/api.php/provide/vod</td>
       <td class="num">4.0</td>
-      <td class="num">128377</td>
-      <td class="num">842ms</td>
+      <td class="num">128407</td>
+      <td class="num">1059ms</td>
       <td class="num">20</td>
       <td><span class="dim">未深测</span></td>
     </tr>
