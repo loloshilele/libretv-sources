@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 自动测活源",
   "version": 2,
-  "snapshotDate": "2026-12-24",
+  "snapshotDate": "2026-12-25",
   "generatedBy": "libretv_sources_build.py",
   "sources": [
     {
@@ -227,10 +227,10 @@
       "detail": "https://thzy1.me"
     },
     {
-      "name": "越南资源站",
-      "url": "https://api.vnzyz.com/api.php/provide/vod",
+      "name": "艾旦资源站",
+      "url": "https://lovedan.net/api.php/provide/vod",
       "isAdult": false,
-      "detail": "https://api.vnzyz.com"
+      "detail": "https://lovedan.net"
     },
     {
       "name": "小鸡资源站",
