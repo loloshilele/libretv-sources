@@ -1,15 +1,9 @@
 {
   "name": "LibreTV 自动测活源",
   "version": 2,
-  "snapshotDate": "2026-12-28",
+  "snapshotDate": "2026-12-29",
   "generatedBy": "libretv_sources_build.py",
   "sources": [
-    {
-      "name": "新极品资源站",
-      "url": "https://jipinvip1.com/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://jipinvip1.com"
-    },
     {
       "name": "暴风资源站",
       "url": "https://bfzyapi.com/api.php/provide/vod",
