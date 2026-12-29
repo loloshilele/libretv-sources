@@ -5,6 +5,12 @@
   "generatedBy": "libretv_sources_build.py",
   "sources": [
     {
+      "name": "新极品资源站",
+      "url": "https://jipinvip1.com/api.php/provide/vod",
+      "isAdult": false,
+      "detail": "https://jipinvip1.com"
+    },
+    {
       "name": "暴风资源站",
       "url": "https://bfzyapi.com/api.php/provide/vod",
       "isAdult": false,
@@ -219,12 +225,6 @@
       "url": "https://thzy1.me/api.php/provide/vod",
       "isAdult": false,
       "detail": "https://thzy1.me"
-    },
-    {
-      "name": "艾旦资源站",
-      "url": "https://lovedan.net/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://lovedan.net"
     },
     {
       "name": "越南资源站",
