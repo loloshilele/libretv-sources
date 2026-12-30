@@ -233,6 +233,12 @@
       "detail": "https://api.vnzyz.com"
     },
     {
+      "name": "小鸡资源站",
+      "url": "https://api.xiaojizy.live/provide/vod",
+      "isAdult": false,
+      "detail": "https://api.xiaojizy.live"
+    },
+    {
       "name": "番号资源站",
       "url": "http://fhapi9.com/api.php/provide/vod",
       "isAdult": false,
